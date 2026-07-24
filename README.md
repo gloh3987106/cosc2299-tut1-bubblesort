@@ -26,3 +26,6 @@ procedure bubbleSort(A : list of sortable items)
  endfor
  endfor
 end procedure
+
+To run the Java program, use Maven and Command Prompt and the following line:
+mvn compile exec:java
